@@ -6,8 +6,8 @@
 // "service_role".
 // =====================================================================
 window.CONFIG_VIATURAS = {
-  SUPABASE_URL: 'https://SEU-PROJETO.supabase.co',
-  SUPABASE_CHAVE_PUBLICA: 'COLE_AQUI_A_CHAVE_PUBLICA',
+  SUPABASE_URL: 'https://lwmrtykellfteusaywvd.supabase.co',
+  SUPABASE_CHAVE_PUBLICA: 'sb_publishable_cPpP52ie0U9jtkIH0Em8fA_OAz_szbG',
   UNIDADE: '7º GB',
   VERSAO: '1.0.0'
 };
