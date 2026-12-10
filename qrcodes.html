@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>QR Codes das viaturas — 7º GB</title>
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  @page { size: A4; margin: 12mm; }
+  .folha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8mm; }
+  .etiqueta-qr {
+    border: 2px solid #14213D; border-radius: 5mm; padding: 5mm; text-align: center; background: #fff;
+    display: flex; flex-direction: column; align-items: center; gap: 2mm; break-inside: avoid; page-break-inside: avoid;
+  }
+  .etiqueta-qr .cab { font-size: 12px; font-weight: 700; color: #14213D; letter-spacing: .06em; text-transform: uppercase; }
+  .etiqueta-qr .pref { font-size: 30px; font-weight: 800; color: #14213D; }
+  .etiqueta-qr .info { font-size: 12px; color: #5B6270; }
+  .etiqueta-qr svg { width: 58mm; height: 58mm; }
+  .etiqueta-qr .instr { font-size: 12px; color: #1B1F29; }
+  @media print { .pagina { padding: 0; max-width: none; } .etiqueta-qr { border-color: #000; } }
+</style>
+<script src="config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script type="module" src="js/qrcodes.js"></script>
+</head>
+<body>
+<header class="topo sem-impressao">
+  <div class="marca">Controle de Viaturas <span>· QR Codes</span></div>
+</header>
+<main class="pagina" id="conteudo"><div class="carregando">Carregando…</div></main>
+</body>
+</html>
