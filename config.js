@@ -8,6 +8,7 @@
 window.CONFIG_VIATURAS = {
   SUPABASE_URL: 'https://lwmrtykellfteusaywvd.supabase.co',
   SUPABASE_CHAVE_PUBLICA: 'sb_publishable_cPpP52ie0U9jtkIH0Em8fA_OAz_szbG',
+  EMAIL_GERENCIADOR: 'stsgt@cbmpe.gov.com.br',
   UNIDADE: '7º GB',
-  VERSAO: '1.0.0'
+  VERSAO: '1.1.0'
 };
